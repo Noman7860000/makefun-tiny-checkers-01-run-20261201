@@ -99,7 +99,7 @@ def R(B,W,G,s,q,d,a,b,pl,rp):
 def C(B,W,G,s,q,rp):
  ms=H(B,W,G,s,1)
  if len(ms)==1:return ms[0]
- SC={};bs=ms[0];ND[0]=0;MV[0]+=1;LL[0]=14000 if MV[0]<700 else 7000 if MV[0]<1200 else 3500
+ SC={};bs=ms[0];ND[0]=0;MV[0]+=1;LL[0]=20000 if MV[0]<700 else 10000 if MV[0]<1200 else 5000
  for d in range(1,17):
   try:
    a=-10001;bb=-10001;bm=bs
